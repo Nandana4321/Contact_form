@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+  <label>Name:</label>
+  <input type="text" id="name" placeholder="Enter your name">
+  <div id="nameError" class="error"></div>
+
+  <label>Email:</label>
+  <input type="text" id="email" placeholder="Enter your email">
+  <div id="emailError" class="error"></div>
+
+  <label>Message:</label>
+  <textarea id="message" placeholder="Type your message"></textarea>
+  <div id="messageError" class="error"></div>
+
+  <button type="submit">Submit</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
